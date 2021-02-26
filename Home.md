@@ -5,3 +5,9 @@ Har skapat en databas, som innehåller tables och fields för de olika delarna s
 
 ## Vecka 6
 Skapat en enkel mappstruktur till projektet, som views, public, osv. Har dock tänkt och suttit fast kring hur och vart jag ska ens börja kodmässigt...
+
+## Vecka 7
+Sportlov!
+
+## Vecka 8
+Korrigerat min mappstruktur och databas, samt fixat en halvfungerande login/register sida. Enkel SCSS har även lagts till i projektet. Jag har även använt mig av Ruby-kod som skrivits sedan innan, med mixade resultat. Fler korrigeringar planeras att skapas i kommande lektioner.
