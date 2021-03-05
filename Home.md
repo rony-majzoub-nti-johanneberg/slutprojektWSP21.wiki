@@ -11,3 +11,6 @@ Sportlov!
 
 ## Vecka 8
 Korrigerat min mappstruktur och databas, samt fixat en halvfungerande login/register sida. Enkel SCSS har även lagts till i projektet. Jag har även använt mig av Ruby-kod som skrivits sedan innan, med mixade resultat. Fler korrigeringar planeras att skapas i kommande lektioner.
+
+## Vecka 9
+Redigerat Login/Register sidorna för att bättre representera stilen som finns i digitala skissen. Huvudsidan har lite wireframes nu, men planeras att ersättas med riktig innehåll som tas från databasen. Massa CSS har lagts till (jag vet, ber om ursäkt :P).
