@@ -17,3 +17,6 @@ Redigerat Login/Register sidorna för att bättre representera stilen som finns 
 
 ## Vecka 10
 Försökt lägga in en sida där man kan lägga till nya items, med egna bilder, namn, lager och pris. Kategorier planeras också att läggas in i framtiden. I nuläget fungerar inte denna sidan dock.
+
+## Vecka 11
+Uppladdning av filer till databasen funkar nu! Enda problemet är hur jag ska displaya content som direkt tas därifrån. Jag har använt mig av kod från tidigare projekt samt tagit hjälp av andra, men jag får fortfarande en TypeError av någon anledning. Ett additionellt Admin-läge planeras att läggas in.
