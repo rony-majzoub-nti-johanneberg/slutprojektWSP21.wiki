@@ -20,3 +20,6 @@ Försökt lägga in en sida där man kan lägga till nya items, med egna bilder,
 
 ## Vecka 11
 Uppladdning av filer till databasen funkar nu! Enda problemet är hur jag ska displaya content som direkt tas därifrån. Jag har använt mig av kod från tidigare projekt samt tagit hjälp av andra, men jag får fortfarande en TypeError av någon anledning. Ett additionellt Admin-läge planeras att läggas in.
+
+## Vecka 12
+Både uppladdning av filer samt visning av filer fungerar helt felfritt nu! En route till varsin produkt har också lagts till, som hämtar samma data som huvudsidan, beroende på den produkten man har klickat på. Ikoner har lagts till inom headern, som planeras att få mer funktionalitet senare. Nästa gång skall jag försöka lägga till både "pengar" för varje användare, och ett sätt att välja hur många av en produkt som man vill köpa. Ett Admin-läge samt en varukorg får också läggas in ifall extratid återstår.
