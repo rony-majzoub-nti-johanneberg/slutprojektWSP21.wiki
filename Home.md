@@ -23,3 +23,12 @@ Uppladdning av filer till databasen funkar nu! Enda problemet är hur jag ska di
 
 ## Vecka 12
 Både uppladdning av filer samt visning av filer fungerar helt felfritt nu! En route till varsin produkt har också lagts till, som hämtar samma data som huvudsidan, beroende på den produkten man har klickat på. Ikoner har lagts till inom headern, som planeras att få mer funktionalitet senare. Nästa gång skall jag försöka lägga till både "pengar" för varje användare, och ett sätt att välja hur många av en produkt som man vill köpa. Ett Admin-läge samt en varukorg får också läggas in ifall extratid återstår.
+
+## Vecka 13
+Påsklov!
+
+## Vecka 14
+Påsklov!
+
+## Vecka 15
+Lagt till en bakåtknapp och har gett varje user en viss mängd "pengar" som de kan använda för att köpa items. Har också ändrat hur kundvagnen ska fungera. Nu finns en ny tabell (cart_item), där data från ett visst item tas ifrån "item" tabellen, och sedan läggs till i "cart_item".
